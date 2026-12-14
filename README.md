@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Sotiris!
 
-I'm a 5th-year Electrical & Computer Engineering student at the National Technical University of Athens (NTUA). I like working close to the hardware: **computer architecture, HPC and systems**, and applying **ML to architecture problems**.
+I'm a final-year Electrical & Computer Engineering student at the National Technical University of Athens (NTUA). I like working close to the hardware: **computer architecture, HPC and systems**, and applying **ML to architecture problems**.
 
 # 💻 Tech Stack
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge) ![OpenMP](https://img.shields.io/badge/OpenMP-1A5A9A?style=for-the-badge) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
